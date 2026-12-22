@@ -16,7 +16,6 @@ Software Engineering student at **MUST University** (Tunis), building **LLM, RAG
 | [**voice-spoofing-detection**](https://github.com/kahlanzzi/voice-spoofing-detection) *(team, in progress)* | Detecting synthetic / spoofed speech to prevent voice fraud | Team lead · full SDLC with a frozen experimental protocol · FastAPI backend + React web app |
 | [**steg-fraud-detection**](https://github.com/Doniaa00/steg-fraud-detection) | Fraud detection for the Tunisian electricity & gas company from 4.5M invoices | Tuned LightGBM, ROC-AUC 0.86, leakage found and guarded against · [live dashboard](https://steg-fraud-detection-kvjvdh8wqvjgo4toqjy6ac.streamlit.app/) |
 | [**machine-learning-portfolio**](https://github.com/Doniaa00/machine-learning-portfolio) | Applied ML case studies | Heart-disease prediction optimized for recall (91.2%), with report and presentation |
-| [**accelerated_network_SoC-Contributions**](https://github.com/Doniaa00/accelerated_network_SoC-Contributions) | My contributions to a CNN-on-SoC research project | Training scripts, evaluation, dataset analysis |
 
 ---
 
