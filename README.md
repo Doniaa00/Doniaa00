@@ -1,4 +1,4 @@
-<a href="https://doniaa00.github.io/donia-portfolio/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp"><img src="assets/banner-light.webp" alt="Donia Mabrouk, AI Engineer. Machine learning, deep learning and AI for cybersecurity. Open the portfolio." width="100%"></picture></a>
+<a href="https://doniaa00.github.io/donia-portfolio/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp"><img src="assets/banner-light.webp" alt="Donia Mabrouk, AI Engineer, in front of a turning 3D network. Machine learning, deep learning and AI for cybersecurity. Open the portfolio." width="100%"></picture></a>
 
 <p>
 <a href="https://doniaa00.github.io/donia-portfolio/"><img src="assets/btn-portfolio.svg" alt="Open my portfolio" height="40"></a>
@@ -29,7 +29,7 @@ Hybrid retrieval (BM25 + BGE-M3 dense, RRF fusion) + cross-encoder reranking, ci
 
 <a href="https://doniaa00.github.io/donia-portfolio/#audio"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/voice-still.webp"><img src="assets/voice.webp" alt="Animation of a 3D spectrogram changing from a natural voice to a more regular synthetic one. Generated signals, not model output." width="400" align="left"></picture></a>
 
-### [voice-spoofing-detection](https://github.com/kahlanzzi/voice-spoofing-detection) <em>(team, in progress)</em>
+### [voice-spoofing-detection](https://github.com/kahlanzzi/voice-spoofing-detection) <em>(team, v2 in production)</em>
 
 Detecting synthetic / spoofed speech to prevent voice fraud
 
